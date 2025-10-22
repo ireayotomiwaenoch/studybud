@@ -48,7 +48,7 @@ body {
   font-weight: 400;
   font-size: 1.5rem;
   color: var(--color-light-gray);
-  background-color: whitesmoke;
+  background-color: var(--color-bg);
   min-height: 100vh;
 }
 
